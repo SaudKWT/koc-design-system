@@ -16,7 +16,9 @@ from playwright.sync_api import sync_playwright
 
 SRC = pathlib.Path(sys.argv[1]).resolve()
 AXE = pathlib.Path(sys.argv[2]).read_text()
-EXE = sorted(glob.glob("/opt/pw-browsers/chromium-*/chrome-linux/chrome"))[0]
+# The preinstalled Chromium's folder is chrome-linux in older images and
+# chrome-linux64 in newer ones.
+EXE = sorted(glob.glob("/opt/pw-browsers/chromium-*/chrome-linux*/chrome"))[0]
 L = "[role=tabpanel]:not([hidden]) "
 fails = []
 def check(ok, msg):

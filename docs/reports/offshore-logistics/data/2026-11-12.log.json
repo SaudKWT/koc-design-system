@@ -1,0 +1,342 @@
+{
+  "reportDate": "2026-11-12",
+  "source": "report.xlsx",
+  "port": {
+    "from": "05.11.2026",
+    "to": "11.11.2026",
+    "days": [
+      {
+        "day": "Thursday",
+        "date": "05.11.2026",
+        "status": "Normal",
+        "lines": [
+          "1 truck was dispatched with 2 lifts received from OD1 (RCM-OD-979) to OWS Mina Abdallah, as per delivery ticket RM-SP-9189.",
+          "7 trucks was dispatched with 27 full WBM Mud Skips received from OD1 (RCM-OD-980) to BG-1525 for disposal, as per delivery ticket RM-SP-9190,9192,9193,9194,9195,9196.",
+          "1 truck was dispatched with 2 lifts received from OD1 (RCM-OD-979) to OWS Mina Abdallah, as per delivery ticket RM-SP-9197 .",
+          "8 trucks arrived with 30 empty mud skips from KOC Location BG-1525, as per delivery ticket RDT-SP-9180,9181,9182,9183,9184,9185,9186,9187.",
+          "1 truck was dispatched with 3 lifts received from OD1 (RCM-OD-979) to COSL Mina Abdallah, as per delivery ticket RM-SP-9188.",
+          "4 trucks dispatched with 15 full WBM cutting skips to BG-1525 disposal WBM pit.",
+          "Cargo operation with CA5, offloaded 2 backload cargo lifts from CA-5 deck & loaded 18lifts on CA5 deck as per updated Lookahead received from Rig Oriental Dragon-1.",
+          "Cargo operation with CA3, offloaded 27 cargo lifts (Ex.RCM-OD-980) from Vessel CA3 as per updated Lookahead received from Rig Oriental Dragon-1.",
+          "Offloaded 8 trucks carry with 30 empty mud skips received from KOC location BG-1525 after disposal of mud cutting sand loaded on CA5.",
+          "Loaded 7 trucks with 27 Full Mud cutting skips received from OD1 as per RCM-OD-980 and sent to KOC location BG-1525 for disposal.",
+          "Loaded 2 trucks with Odfjell equipment received from OD1 as per RCM-OD-979 & 980 and sent toOdfjell Facility.",
+          "loaded 1 truck with 3 backload COSL cargo lifts as per RCM-OD-979 and sent to COSL facility.",
+          "Cargo operation with Vessel CA3, loaded with 12 empty mud skips on CA3 deck as per updated Lookahead received from OD1.",
+          "Loaded 15 empty mud skips on CA1 Cargo Manifest No. CM-OD-1064.",
+          "Loaded 8 trucks with total of 15 Full mud skips with WBM cuttings, as per RM-SP-9198,9199,9200,9201"
+        ],
+        "defects": [],
+        "_rows": [
+          4,
+          18
+        ],
+        "iso": "2026-11-05"
+      },
+      {
+        "day": "Friday",
+        "date": "06.11.2026",
+        "status": "Normal",
+        "lines": [
+          "1 truck dispatched with one empty mini container to Gyro data for collection of Wire line Gyro tools as per Call Off OD-SH1R-C-1-16.",
+          "4 trucks arrived with 15 empty mud skips from KOC Location BG-1525, as per delivery ticket RDT-SP-9198,9199,9200,9201.",
+          "1 truck arrived from Gyro data with one 6ft mini container Carry with Wireline Gyro tools as per Call Off OD-SH1R-C-1-16.",
+          "4 trucks send with of 14 mud skips WBM cuttings to KOC disposal site BG-1525 as per road manifest no.RM-SP-9198 to RM SP-9201.",
+          "Offloaded 3 trucks carry with 12 empty mud skips received from KOC location BG-1525 after disposal of mud cutting sand loaded on CA5.",
+          "Cargo operation with Charlie-3, loaded 10 Empty mud skips on Vessel Charlie-3 deck.",
+          "Cargo operation with Charlie-3, offloaded 10 Empty mud skips from Charlie-3 deck.",
+          "Cargo operation with CA5,and loaded 20 empty mud skips on CA5 as per updated Lookahead received from OD1.",
+          "Offloaded 15 the empty skips from trucks & loaded on Vessel Crest Argus-5.",
+          "Loaded one truck with one Empty 6ft Mini container & sent to Gyro data to collect Eireline Gyro tools as per Call Off OD-SH1R-C-1-16.",
+          "Loaded one truck with 2 backload COSL cargo lifts as per RCM-OD-979 and sent to COSL facility.",
+          "Offloaded one Truck from Gyro data withone 6ft mini container carry with Wire line Gyro tools as per Call OffOD-SH1R-C-1-16.",
+          "Cargo operation with CA3, offloaded RCM-OD-983.",
+          "Loaded 4 trucks with total of 14 Full mud skips with WBM cuttings"
+        ],
+        "defects": [],
+        "_rows": [
+          19,
+          32
+        ],
+        "iso": "2026-11-06"
+      },
+      {
+        "day": "Saturday",
+        "date": "07.11.2026",
+        "status": "Normal",
+        "lines": [
+          "1 truck send with 2 backload COSL cargo lifts as per RCM-OD-982 to COSL warehouse as per RM-SP-9203.",
+          "1 truck sent with 3 X Empty 6ft. Mini container to Cementing Facility to collect Cementing Chemicals as per Call Off ODSH1R-C-2-8. (RM-SP-9212).",
+          "1 truck sent with 5 Empty 6ft. Mini container to Baroid Magwa Plant to collect Baroid Mud Chemicals as per Call Off OD SH1R-C-5-4. (RM-SP-9213).",
+          "1 truck arrived with 3 X 6ft. Mini container with Cement Chemicals & 2 X loose Chemical IBC Tank. from Cementing Facility as per Call Off OD-SH1R-C-2-8.",
+          "1 truck arrived at Shuaiba Berth-20 with 2 baskets from Odfjell with 30\" Casing Handling package as per Call Off OD-SH1R-C-1-13 & OD-SH1R-C-2-13(REV-I) (OWS-DT-TRS-087).",
+          "2 truck arrived at Shuaiba Berth-20 with 4 baskets from Odfjell with 30\" Casing Handling package as per Call Off OD-SH1R-C-1-13 & OD-SH1R-C-2-13(REV-I) (OWS-DT-TRS-087).",
+          "3 truck arrived with 10 empty mud skips from KOC Location BG-1525, as per delivery ticket RDT-SP-9208,9210.9011",
+          "4 trucks sent with of 14 mud skips with WBM cuttings to KOC disposal pit BG-1525 as per road manifest no.RM-SP-9214 to RM-SP-9217.",
+          "2 trucks arrived from the KOC disposal pit BG-1525 with 8 empty mud skips.",
+          "Cargo operation with CA1, offloaded 14 Full WBM skips from CA1 as per RCM-OD-984 received from OD1 & loaded on 4 trucks and sent for disposal at KOC location BG-1525.",
+          "Loaded 1 truck with 3 Empty 6ft. Mini container & sent to Cementing Facility to collect Cementing Chemicals as per Call Off OD-SH1R-C-2-8.",
+          "Loaded 1 truck with 5 Empty 6ft. Mini container & sent to Baroid Magwa Plant to collect Baroid Mud Chemicals as per Call Off OD-SH1R-C-5-4.",
+          "Offloaded one truck carry with 3 X 6ft. Mini container with Cement Chemicals & 2 X loose IBC tanks from Cementing Facility as per Call Off OD-SH1R-C-2-8 , the Cement Chemicals, shifted loose IBC tanks to 2.5mtr. H/H Basket & Loaded on CA1.",
+          "Offload 1 Lowbedtruck carry with with Cementing Batch Mixer and 1 X 3mtr. H/H Basket carry with Cementing connections and loaded on CA1.",
+          "Offloaded 3 trucks carry with 10 empty skips arrived from BG-1525 location & loaded on CA1.",
+          "Offload 3 trucks arrived with 5 cargo baskets from Odfjell C/w 30\" Casing handling package as per Call Off OD-SH1R-C-1-13 & OD-SH1R-C-2-13(REV-I) and loaded on CA1.",
+          "Loaded 4 trucks with of 14 mud skips with WBM cuttings as per road manifest no.RM-SP-9214 to RM SP-9217."
+        ],
+        "defects": [],
+        "_rows": [
+          33,
+          49
+        ],
+        "iso": "2026-11-07"
+      },
+      {
+        "day": "Sunday",
+        "date": "08.11.2026",
+        "status": "Normal",
+        "lines": [
+          "2 truck arrived with 6 empty mud skips from KOC Location BG-1525 as per delivery ticket RDT-SP-9210,9211.",
+          "1 truck arrived at Shuaiba Port with 26-3/4\" Riser Spool from COSL Warehouse as per Call Off OD-SH1R-C-5-3 as per COSL-DT-OD-SH1R-C-5-3.",
+          "1 truck arrived at Shuaiba Port with 21 X 10ft. Container, 2 empty trash Skips & 1 Oxygen Gas Cylinder Rack from COSL Warehouse as per Call Off OD-SH1R-C-5-3 as per COSL-DT-OD-SH1R-C-5-3.",
+          "1 truck arrived at Shuaiba Port with 1 X 30\" Overshot Packer & 1 X 30\" Overshot Mandrel from COSL Warehouse as per Call Off OD-SH1R-C-5-3 as per COSL-DT-OD-SH1R-C-5-3.",
+          "1 truck arrived at Shuaiba Port with 1 X 7mtr. Cargo basket with Jettin Tool and two X-Overs from Odfjell as per Call Off OD-SH1R-C-1-15 (OWS-DT-DRT-090).",
+          "1 truck arrived at Shuaiba Port with 20 Empty IBC tanks from Shuaiba Pipe Yard as per HPM-DT-1645.",
+          "1 truck departed from Shuaiba Berth-20 with 1 X 7mtr. H/H Basket carry with 36\" & 38\" Casing protectors and 59 Wire Rope Slings to Shuaiba Pipe Yard for safe storage (RM-SP-9219).",
+          "1 truck sent with 13 IBC tanks Solid Cement & Mud cuttings from Shuaiba port and 7 more IBC tanks from Shuaiba Pipe Yard to Arabian Gulf, Mina Abdullah as per RM-SP-9220.",
+          "1 truck sent with 20 IBC tanks Solid Cement & Mud cuttings to Arabian Gulf, Mina Abdullah for disposal as per RM-SP-9224.",
+          "5 truck departed from Shuaiba Port berth-20 with 22 empty damaged mud skips to Baroid Magwa plant as per RM-SP-9218,9221,9222,9223,9225 for repair and return.",
+          "1 truck departed with food containers belongs to OPH to Al-Rashed yard (Mina Abdullah).",
+          "Cargo operation with CA5, loaded 6 empty Mud skips and one 7mtr Cargo basket on CA-5 deck as per updated Lookahead received from OD1.",
+          "Offloaded 2 trucks with 6 empty mud skips arrived from BG-1525 location after disposal of WBM cuttings, Loaded the empty Mud Skips on CA5 deck.",
+          "Offloaded 4 trucks carry with 7 COSL cargo lifts & 1 X 7mtr Cargo basket with Odfjell jetting tool at Shuaiba Port Berth-20. 7 mtr. basket loaded on CA5.",
+          "Loaded 5 trucks with 22 Damaged mud skips from Shuaiba Berth-20 & Shuaiba Pipe yard and sent to Baroid Magwa plant for repair & return.",
+          "Loaded 2 trucks with 40 IBC tanks with solid Cement & mud cuttings from Shuaiba Port berth-20 & Shuaiba Pipe Yard & sent to Arabian Gulf Mina Abdullah for disposal.",
+          "Cargo operation with CA3, offloaded 20 backload cargo lifts from CA3 deck as per RCM-OD-986.",
+          "Loaded 18 Full WBM cutting skips on 5 trucks to KOC disposal pit BG1525 as per road manifest no.RM-SP-927 to RMSP-9231.",
+          "Loaded 18 Empty mud skips on CA3."
+        ],
+        "defects": [],
+        "_rows": [
+          50,
+          68
+        ],
+        "iso": "2026-11-08"
+      },
+      {
+        "day": "Monday",
+        "date": "09.11.2026",
+        "status": "Normal",
+        "lines": [
+          "1 truck was dispatched with Full trash skip received from OD1 (RCM-OD-986) to COSL Mina Abdallah facility, as per delivery ticket RM-SP-9232.",
+          "1 truck was dispatched with 3 Empty Breathing Cylinder Rack received from OD1 (RCM-OD-986) to Solas Marine Mina Abdallah facility, as per delivery ticket RM-SP-9232.",
+          "1 pickup was dispatched with hand carry received from OD1 (RCM-OD-986) to Cementing & BSS Lab Hall Mina Abdallah, as per delivery ticket RM-SP-9233.",
+          "2 trucks were dispatched with 7 Full Mud Skips received fromOD1 (RCM-OD-987) to KOC Location BG-1525 for disposal, as per delivery ticket RM-SP-9234,9235.",
+          "1 truck was dispatched with 4 x 6’minicontainers received from OD1 (RCM-OD-987) to BSS Mud Plant ,as per delivery ticket RM-SP-9236.",
+          "1 truck arrived with 6 mtr. Basket carry with Casing platform for OD1 (calloff:OD-SH1R-C-3-2) from Shuaiba Port Pipe Yard, as per delivery ticket HPM-DT-1646.",
+          "1 truck arrived with 6’ mini containercarry with Chemical loads for OD1 (calloff:OD-SH1R-C-5-4) from BSS Mud Plant facility, as per delivery ticket BAR-DT-23.",
+          "2 trucks arrived with 2 KOC Baker MLS tools from HETCO Ahmadi Lot-8 facility and unloaded at KOC Shuaiba Port Pipe Yard.",
+          "1 truck was dipatched with empty food containers to Reliance yard for refilling as per Road manifest no.RM-SP-9242.",
+          "1 truck arrived with food containers from Reliance yard.",
+          "Loaded 1 truck with 2 Units and sent to COSL and Solas.",
+          "Loaded 2 trucks with 7 Full Mud Skips to BG-1525 for disposal.",
+          "Loaded 1 truck with 4 Containers and sent to Baroid.",
+          "Offloaded 1 truck with 1 Basket with Casing Platform and Bit Breaker.",
+          "Offloaded 1 truck with 6 Chemicl Containers from Baroid.",
+          "Offloaded 2 trucks with KOC Baker MLS Equipment from Hetco Yard.",
+          "Cargo operation with CA1, offloaded Backloads as per RCM-OD-987.",
+          "Cargo operation with CA1, loaded cargo CM-OD-1071 on CA1 deck (food containers, 10 Mini Containers received from Baroid as per OD-SH1R-C-5-4, Baskets OFE10-011 and OFE10-013 \"with 26\" Bit also\", 20 x Empty IBC's, Basket TSHHB031 with Casing Platform as per OD-SH1R-C-3-2 and 26\" Bit Breaker as per OD-SH1R-E-1-2)"
+        ],
+        "defects": [],
+        "_rows": [
+          69,
+          86
+        ],
+        "iso": "2026-11-09"
+      },
+      {
+        "day": "Tuesday",
+        "date": "10.11.2026",
+        "status": "Normal",
+        "lines": [
+          "1 truck was dispatched with Gyro data Tools received from OD1 (RCM-OD-987 ) to Gyro data Ahmadi facility,as per delivery ticket RM-SP-9243.",
+          "2 trucks arrived with 7 Empty Mud Skips received from KOC Location BG-1525 for disposal, as per delivery ticket RDT-SP-9234,9235.",
+          "1 truck arrived with 24’’ MLS Equipment from Ahmadi KOC Store and unloaded at KOC Shuaiba Port Pipe Yard.",
+          "1 Boom truck arrived with two 33’’TCI Drill Bits from KOC Pipe Yard and unloaded at Shuaiba PortBerth–20, as per delivery ticket(HPM-DT-1647 ).",
+          "1 truck arrived with 10’ Container COSL Equipment for OD1 (CallOff:OD-SH1R-C-6-3) from COSL Mina Abdallah facility, as per delivery ticket COSL-DT- OD-SH1R-C-6-3.",
+          "1 truck arrived with 6’ Mini Container Empty received from Gyro data Ahmadi facility, as per delivery ticket (HPM-DT-1648).",
+          "1 truck arrived with three 6’mini–Containercarry with Bags Baracarb–5 received form BAROID BSS to Shuaiba PortBerth–20 as per delivery ticket ( HMP-DT-1649 ).",
+          "1 truck arrived with Casing from Hetco Yard Ahmadi facility and Unload at KOC Shuaiba Pipe Yard.",
+          "5 Vacuum Tankers sent to MG-0348 Pit with WBM slops for disposal as per Road Manifest RM-SP-9244 to RM-SP-9247.",
+          "4 trucks were dispached with 14 Full WBM Skips to BG-1525 PIT for disposal.",
+          "Loading cargo on CA-1.",
+          "Loaded 1 truck with backload of 1 Lift with Gyro Tools as per (RCM-OD-987).",
+          "Offloaded 2 trucks with 7 Empty Mud Skips from BG-1525.",
+          "Offloaded 1 truck with 24\" MLS Equipment from KOC.",
+          "Offloaded 1 Boom truck with 2 x 33\" Drill Bits from Pipe Yard.",
+          "Offloaded 1 truck with Rig Spares from COSL.",
+          "Cargo operation on CA-3 (CM-OD-1072), loaded 21 Empty mud skips, 3 Lifts COSL Cargo as per OD-SH1R-C-6-3, 3 Mini Containers as per OD-SH1R-C-8- 4.",
+          "Offloaded 1 truck with Mud Chemicals from Baroid."
+        ],
+        "defects": [],
+        "_rows": [
+          87,
+          104
+        ],
+        "iso": "2026-11-10"
+      },
+      {
+        "day": "Wednesday",
+        "date": "11.11.2026",
+        "status": "Normal",
+        "lines": [
+          "1 truck was dispatched with7 mtr Cargo Basket NOV Shock Sub received from OD1 (RCM-OD-988) to NOV Ahmadi facility, as per delivery ticket RM-SP-9248.",
+          "1 truck was dispatched with COSL tools & Trash Basket received from OD1 (RCM-OD-988) to COSL Mina Abdullah facility, as per delivery ticket RM-SP-9249.",
+          "2 trucks were dispatched with 6 Full Mud Skips received from OD1 (RCM-OD-989) to KOC Location BG-1525 for disposal, as per delivery ticket RM-SP - 9250,2951.",
+          "1 truck was dispatched with 10ft Container COSL Rig Supplies received from OD1 (RCM-OD-989) to COSL Mina Abdullah facility, as per delivery ticket RM-SP-9252.",
+          "1 truck arrived with 7mtr Cargo Empty Basket from NOV Ahmadi facility and Unloaded at Shuaiba Port Berth–20,as per delivery ticket HPM-DT-1650.",
+          "1 truck arrived with 20ft Container COSL Equipment from COSL Mina Abdullah facility OD1 (Calloff :DT-SH1R-C-7-3) ,as per delivery ticket COSL-DT-SH1R-C-7-3.",
+          "2 trucks arrived with 6 Empty Mud Skips.",
+          "Loaded 1 truck with backload of 1 Lift with Shock Sub and sent to NOV (RCM-OD-988).",
+          "Loaded 1 truck with backload of 1 Lift and sent to COSL (RCM-OD-988).",
+          "Loaded 2 trucks with backload of 6 Ful Mud Skips and sent to BG-1525 for disposal (RCM-OD-989).",
+          "Loaded 2 trucks with backload of 1 Lift and sent to COSL (RCM-OD-989)",
+          "Offloaded 1 truck with 1 Empty Unit from NOV.",
+          "Offloaded 1 truck with 1 Container from COSL.",
+          "Backloads Offloading Operations with CA-5.",
+          "Cargo operation on CA5 deck (CM-OD-1073), loaded Basket TSB10FT05 with two 30\" Circulating Swages as per OD-SH1R-C-2-2, Basket TSHHB032 with 30\" CRT Equipment as per OD-SH1R-C-2-13, one 20 feet Container from COSL as per OD-SH1R-C-7-3, two Empty mud skips"
+        ],
+        "defects": [],
+        "_rows": [
+          105,
+          119
+        ],
+        "iso": "2026-11-11"
+      }
+    ]
+  },
+  "vessel": {
+    "from": "05.11.2026",
+    "to": "11.11.2026",
+    "days": [
+      {
+        "day": "Thursday",
+        "date": "05.11.2026",
+        "status": "Normal",
+        "lines": [
+          "Vessel CA1- Vessel remains secured at berth 20,Vessel cast off from Shuaiba Port@05:20, proceed to OD1,Arrived 500 M zone@08:09,Vessel under Port side Crane of OD1@08:50,pulledout and exit to 300 M zone due to bad weather@09:00, exit to 500M zone@15:40 ,sailing to Shuaiba@17:30, Vessel arrived and secured Starboard side alongside atBerth20@23:48 and TBY at berth 20",
+          "Vessel CA3- Vessel in position on the s/s OD1, cargo operation, transferred bentonite(28MT),pullout@06:55, Departed to Shuaiba Port@07:15, vessel arrived and secured at berth 20 @ 11:30,cargo operation, received fresh water(36M3),cast of from Shuaiba Port, Departed to OD1@23:35",
+          "Vessel CA5- Vessel arrived berth 20@00:38,Pax OUT,cargo operation, received drill water(375 M3), Pax IN, vessel cast off@12:05,Arrived at OD 1 location@15:30, in position at STBD side of OD1@19:50, cargo operation and transferring drill water to OD1 is in progress.",
+          "Vessel Charlie 3- Vessel STBY at berth 4,"
+        ],
+        "defects": [],
+        "_rows": [
+          4,
+          7
+        ],
+        "iso": "2026-11-05"
+      },
+      {
+        "day": "Friday",
+        "date": "06.11.2026",
+        "status": "Normal",
+        "lines": [
+          "Vessel CA1- Vessel remains secured at berth 20,cargo loaded and offloaded, Vessel cast off from Shuaiba Port@03:58, proceed to OD1,Arrived 500 M zone@06:45,Vessel under STBD side Crane of OD1@07:25,cargo loaded/offloaded, transferred drill water(135M3),received cement from OD1(106MT), transferred bentonite(30T), Vessel under Port side Crane of OD1, cargo operation ios in progress.",
+          "Vessel CA3- Vessel arrived in OD1 location@01:20, in position on the s/s OD1@02:40, cargo operation, transferred bentonite(10.68MT),fresh water(150M3), drill water(150M3), pullout@14:55, Departed to Shuaiba Port, vessel arrived and secured at berth 20 @18:25,cargo operation, receiving fresh water and drill water is in progress at berth 20",
+          "Vessel CA5- Vessel at OD 1 , transferred drill water(345M3),cargo operation, Pax OUT, Pull out 500m@01:46, proceed to Shuaiba, Vessel arrived berth 20@05:25, received drill water(270 M3), cargo operation, vessel cast off@,15:48, Arrived at OD 1 location@19:00, vessel in position of OD1@ 20:15, transferred 590bbl of WBM, cargo operation is in progress.",
+          "Vessel Charlie 3- Vessel STBY at berth 4, Loaded cargo, castoff and proceed to OD1@10:00, vessel called back due to bad weather@10:33, secured alongside of berth 4@11:15 and STBY at berth 4"
+        ],
+        "defects": [],
+        "_rows": [
+          8,
+          11
+        ],
+        "iso": "2026-11-06"
+      },
+      {
+        "day": "Saturday",
+        "date": "07.11.2026",
+        "status": "Normal",
+        "lines": [
+          "Vessel CA1- Vessel remains at OD1, cargo operation, Vessel pulled out from OD1@03:35 , exit to 500 M zone, sailing to Shuaiba@ 03:35, Vessel arrived and secured alongside atBerth20@ 07:20, cargo operation, fresh water received(36M3), drill water(180 M3), Barite(133.33MT), bentonite(37.4MT), Vessel cast off from Shuaiba Port Jetty No. 20@21:02, enroute to OD1",
+          "Vessel CA3- Vessel at berth 20 cargo operation, received drill water(108M3), fresh water(36 M3), cement(64MT), ,cast of from Shuaiba Port, Departed to OD1@04:35, Vessel in position on the s/s od OD1@09:50, transferred cement(64MT),cargo operation, pullout@15:40 exit to 500m zone, anchored , heave up anchor is in progress@ 23:48",
+          "Vessel CA5- Vessel at OD 1 , transferred drill water(180M3),cargo operation, , Pull out 500m@16:30 proceed to Shuaiba, Vessel arrived berth 20@20:30, received fresh water(72 M3), cargo operation, receiving drill water is in progress",
+          "Vessel Charlie 3- Vessel STBY at berth 4, waiting on weather."
+        ],
+        "defects": [],
+        "_rows": [
+          12,
+          15
+        ],
+        "iso": "2026-11-07"
+      },
+      {
+        "day": "Sunday",
+        "date": "08.11.2026",
+        "status": "Normal",
+        "lines": [
+          "Vessel CA1- Vessel arrived at OD1 location@00:06, Anchor heaved up@16:55,Vessel under Ports side Crane of OD1@18:18, Cargo operation is in progress",
+          "Vessel CA3- Vessel approaching OD1, in position on the port side OD1@01:10, cargo operation, pullout@02:45 and standby anchored at OD1 Location,heave up anchor@07:20,in position on the port side of OD1@08:55,transferred fuel (150M3), pull out 500 m@13:00,Departed to Shuaiba Port., vessel arrived and secured at berth 20 @16:25,cargo operation,received drill water(36M3), receiving fresh water is in progress at berth 20",
+          "Vessel CA5- Vessel at 20, cargo operation, received drill water(324M3), vessel cast off@09:55, vessel bring back to Shuaiba, alongside at berth 20@ 11:45, cargo operation, vessel cast off@12:50, Arrived at OD 1 location, in position at STBD side of OD1@17:50, cargo operation, Pull out 500m@ 19:57, remain anchor at OD 1 location.",
+          "Vessel Charlie 3- Vessel STBY at berth 4, waiting on weather."
+        ],
+        "defects": [],
+        "_rows": [
+          16,
+          19
+        ],
+        "iso": "2026-11-08"
+      },
+      {
+        "day": "Monday",
+        "date": "09.11.2026",
+        "status": "Normal",
+        "lines": [
+          "Vessel CA1- Vessel remains at OD1, cargo operation,slops received, Vessel pulled out from OD1@10:54 , exit to 500 M zone, sailing to Shuaiba@ 11:24, Vessel arrived and secured alongside atBerth20@14:30, cargo operation, caargo operation, slops transferred to tanker(619 bbl), cargo operation is in progress.",
+          "Vessel CA3- Vessel at berth 20 cargo operation, received fresh water(108M3), Pax IN, cast of from Shuaiba Port, Departed to OD1@12:15 Vessel in position on the s/s od OD1@16:05,cargo operation,Pax OUT pullout@21:18, exit to 500m zone, anchored and STBY at OD1 location.",
+          "Vessel CA5- Vessel STBY anchored at OD1 Location,heave up anchor@19:30,vessel in position on the STBD side of OD1@20:40, cargo operation, pull out@21:00, exit to 500m zone and STBY at OD1 anchorage area.",
+          "Vessel Charlie 3- Vessel STBY at berth 4, waiting on weather."
+        ],
+        "defects": [],
+        "_rows": [
+          20,
+          23
+        ],
+        "iso": "2026-11-09"
+      },
+      {
+        "day": "Tuesday",
+        "date": "10.11.2026",
+        "status": "Normal",
+        "lines": [
+          "Vessel CA1- Vessel remains at berth 20,cargo operation,Pax IN,Vessel cast off from berth 20 @10:20, Vessel under Port side Crane of OD1@13:55, Pax OUT, cargo operation,Vessel pulled out from OD1@18:52, exit to 500 M zone and STBY at OD1 location.",
+          "Vessel CA3- Vessel STBY anchored at OD1 Location,heave up anchor@04:45,vessel in position on the p/s OD1@06:00, cargo operation, pull out@09:45, exit to 500m zone and STBY,heave up anchor@ 11:26,vessel in position on the p/s OD1@12:35, Pax IN,cargo operation, pull out@13:20 and departed to Shuaiba Port, vessel arrived and secured alongside at berth 20 @16:15, Pax OUT, cargo operation , vessel remain alongside at berth 20",
+          "Vessel CA5- Vessel STBY anchored at OD1 Location,heave up anchor@19:10,vessel in position on the p/s OD1@20:20, cargo operation, transferred drill water(165 M3), pull out@23:35, exit to 500m zone and STBY at OD1 anchorage area.",
+          "Vessel Charlie 3- Vessel STBY at berth 4, waiting on weather."
+        ],
+        "defects": [],
+        "_rows": [
+          24,
+          27
+        ],
+        "iso": "2026-11-10"
+      },
+      {
+        "day": "Wednesday",
+        "date": "11.11.2026",
+        "status": "Normal",
+        "lines": [
+          "Vessel CA1- Vessel remains at OD1 location, Anchor heaved up@09:45,Vessel under Ports side Crane of@11:10,cargo operation, Vessel pulled out from OD1@16:30, exit to 500 M zone, Vessel remains standby anchorage near OD1 location.",
+          "Vessel CA3- Vessel at berth 20, Pax IN, cargo operation, cast of from Shuaiba Port, Departed to OD1@09:00 , Vessel in position on the s/s od OD1@12:55,cargo operation, Pax OUT pullout@16:24, exit to 500m zone, anchored and STBY at OD1 location.",
+          "Vessel CA5- Vessel at OD1, exit to 500m zone, anchored and STBY at OD1 location, Heave up anchor@07:35,vessel in position at port side of OD1@09:00,cargo operation, pull out@10:10,Exit 500m zone, departure to Shuaiba Port@10:25, vessel arrived and secured alongside at berth 20 @14:35,cargo operation ,received drill water (108M3), vessel remain alongside at berth 20.",
+          "Vessel Charlie 3- Vessel STBY at berth 4, waiting on weather."
+        ],
+        "defects": [],
+        "_rows": [
+          28,
+          31
+        ],
+        "iso": "2026-11-11"
+      }
+    ]
+  }
+}

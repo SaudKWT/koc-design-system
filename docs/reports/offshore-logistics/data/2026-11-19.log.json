@@ -1,0 +1,314 @@
+{
+  "reportDate": "2026-11-19",
+  "source": "report.xlsx",
+  "port": {
+    "from": "12.11.2026",
+    "to": "18.11.2026",
+    "days": [
+      {
+        "day": "Thursday",
+        "date": "12.11.2026",
+        "status": "Normal",
+        "lines": [
+          "1 Pickup was dispatched with 2 Hand Carry received from OD1 (RCM-OD-989) to CMT HALL Mina Abdallah, as per delivery ticket RM-SP-9253.",
+          "1 truck arrived with 1 Basketcarry with Fishing tools for OD1 (CallOff:OD-SH1R-C-2-14) from Odfjell Mina Abdallah facility, as per delivery ticket OWS-DT-FIS-032.",
+          "3 trucks were disptched with 12 mud skips with WBM cuttings to KOC disposal site BG1525 as per road manifest no.RM-SP-9254 to RMSP-9256.",
+          "3 trucks arrived with 12 Empty mud skips to Berth No. 20.",
+          "Backload 1 pick up with 2 Hand Carries to Cementing and HPM (RCM-OD-989). (Started: 08.15hrs. Finished: 08.30hrs.",
+          "Offloaded 1 truck with 1 Unit with Fishing Tools from Odfjell. (Started: 10.30hrs. Finished: 10.45hrs.",
+          "Offloaded backload cargo from CA-3 as per RCM-OD-990",
+          "Loaded 1 truck with 3 Mini Containers backload on CA-3 and 3 more available at Berth20 (TSDR012, TSDR066, TSDR030).",
+          "Cargo operation with CA3 (CM-OD-1074) , loaded empty mud skips on CA3 .",
+          "Loaded 3 trucked with 12 mud skips with WBM cuttings."
+        ],
+        "defects": [],
+        "_rows": [
+          4,
+          13
+        ],
+        "iso": "2026-11-12"
+      },
+      {
+        "day": "Friday",
+        "date": "13.11.2026",
+        "status": "Normal",
+        "lines": [
+          "2 trucks were disptched with 7 mud skips with WBM cuttings to KOC disposal site BG-1525.",
+          "1 trucks arrived with 4 Empty mud skips to Berth No. 20.",
+          "Offloaded 1 Truck with 1 Batch Mixer from Cementing.",
+          "Loaded 2 Trucks with 7 Full Mud Skips and sent for disposal.",
+          "Loaded balance Cargo on CA3 (CM-OD-1074).",
+          "Offloaded Backloads from CA5 (RCM-OD-991)."
+        ],
+        "defects": [],
+        "_rows": [
+          14,
+          19
+        ],
+        "iso": "2026-11-13"
+      },
+      {
+        "day": "Saturday",
+        "date": "14.11.2026",
+        "status": "Normal",
+        "lines": [
+          "1 Truck was dispatched with 10ft Container Empty received from OD1 (RCM-OD-990) to COSL Mina Abdullah facility, as per delivery ticket RM-SP-9260.",
+          "1 Truck arrived with 3 Empty Mud Skips received from OD1 (RCM-OD-991) to KOC Location BG-1525 for disposal, as per delivery ticket RM-SP – 9259.",
+          "1 Truck arrived with 6 x 6ft Mud Chemical received from BARIOD Magwa Plant to Shuaiba Port Berth-20,as per delivery ticket HPM-DT-1651.",
+          "1 Truck was dispatched with 10ft Container Empty received from OD1 (RCM-OD-990) to COSL Mina Abdullah facility, as per delivery ticket RM-SP-9260.",
+          "1 Truck arrived with 3 Empty Mud Skips received from OD1 (RCM-OD-991) to KOC Location BG-1525 for disposal, as per delivery ticket RM-SP – 9259.",
+          "1 Truck arrived with 6 x 6ft Mud Chemical received from BARIOD Magwa Plant to Shuaiba Port Berth-20,as per delivery ticket HPM-DT-1651.",
+          "Offloaded 1 Truck with 3 Empty Mud skips after disposal from BG-1525.",
+          "Offloaded 1 Truck with 6 Chemical Containers from Baroid.",
+          "Offloaded 1 Pick Up Truck with Spares from Sperry.",
+          "Loaded 1 Truck with 1 Unit Backload from OD1 (RCM-OD-990) and sent to COSL."
+        ],
+        "defects": [],
+        "_rows": [
+          20,
+          29
+        ],
+        "iso": "2026-11-14"
+      },
+      {
+        "day": "Sunday",
+        "date": "15.11.2026",
+        "status": "Normal",
+        "lines": [
+          "2 Truck were dispatched with 8 Full Mud Skips received from OD1 ( RCM-OD-992 ) to KOC Location BG-1525 for disposal,, as per delivery ticket RM-SP-9261,9262.",
+          "1 Truck was dispatched with 10mtr Basket with 9-1/2’’ Drilling Jar received from OD1 (RCM-OD-992 ) to Odfjell Mina Abdallah facility, as per delivery ticket RM-SP-9263.",
+          "1 Truck was dispatched with COSL Backloads received from OD1 ( RCM-OD-992 ) to COSL Mina Abdallah facility, as per delivery ticket RM-SP-9264.",
+          "1 Truck was dispatched with 6ft x 3 Mini Container with Mud Chemical & 6ft x 1 Mini Container Empty received from OD1 ( RCM-OD-992 ) to BARIOD Magwa Plant BSS, as per delivery ticket RM-SP-9265.",
+          "1 Truck was dispatched with 3mtr x 3 H/H Basket Empty to Odfjell Mina Abdallah facility, as per delivery ticket RM-SP-9266.",
+          "1 Truck was dispatched with 3mtr & 7mtr H/H Basket with Fishing Tools Return to Odfjell Mina Abdallah facility, as per delivery ticket RM-SP-9267.",
+          "1 Truck was dispatched with 15mtr H/H Basket Casing Tools Return to Odfjell Mina Abdallah facility, as per delivery ticket RM-SP-9268.",
+          "1 Truck arrived with 1 x 10 Container with COSL Equipment & Empty General Trash Basket ( Call Off: OD-SH1R-E-1-3 ) from COSL Mina Abdallah facility, as per delivery ticket COSL-DT- OD-SH1R-E-1-3A.",
+          "2 Truck arrived with 8 Empty Mud Skips received from OD1 ( RCM-OD-992 ) to KOC Location BG-1525 for disposal,, as per delivery ticket RDT-SP-9261,9262.",
+          "1 Pickup arrived with two 24\" Casing drifts from KOC LandRig UPDC-879 to Halliburton Shuaiba Port Berth#20.",
+          "1 Pickup arrived with Casing drifts from Odfjell Mina Abdallah to Halliburton Shuaiba Port Berth#20.",
+          "1 Tuck arrived with 8 jts, 9-1/2’’Drill Collar for OD1 (CallOff:OD-SH1R-E-1-3) from COSL Mina Abdallah facility, as per delivery ticket COSL-DT- OD-SH1R-E-1-3B.",
+          "1 Truck arrived with7 jts of 9-1/2’’Drill Collar & 2jts of 8-1/4’’ Pony Collar for OD1 (CallOff:OD-SH1R-E-1-3) from COSL Mina Abdallah facility, as per delivery ticket COSL-DT- OD-SH1R-C-3-3C.",
+          "Loaded 2 Trucks with 8 Full Cutting Skips backload from OD1 and sent to BG-1525 for disposal.",
+          "Loaded 1 Truck with 1 Basket with backload of Drilling Jar and sent to Odfjell.",
+          "Loaded 1 Truck with 1 Backloads of Rig Spares and sent to COSLl.",
+          "Loaded 1 Truck with 4 Units Backload from OD1 and sent to Baroid.",
+          "Loaded 4 Trucks with Backloads and Empty Baskets and sent to Odfjell.",
+          "Offloaded 3 Trucks with Rig Spares and Tubulars from COSL.",
+          "Offloaded 2 Trucks with 8 Empty Mud Skips from BG-1525 from COSL."
+        ],
+        "defects": [],
+        "_rows": [
+          30,
+          49
+        ],
+        "iso": "2026-11-15"
+      },
+      {
+        "day": "Monday",
+        "date": "16.11.2026",
+        "status": "Normal",
+        "lines": [
+          "OneTruck was dispatched with 6x30’’Casing CATID70126882 Preslung from Shuaiba Port Berth–20to Shuaiba Port KOC PipeYard,as per delivery ticket RM-SP-9269",
+          "OneTruck was dispatched with5x30’’Casing CATID70126882 Preslung from Shuaiba Port Berth–20 to Shuaiba Port KOC Pipe Yard,as per delivery ticket RM-SP-9270",
+          "OneTruck was dispatched with 5x30’’Casing CATID70126882 Preslung from ShuaibaPortBerth–20to Shuaiba Port KOC Pipe Yard,as per delivery ticket RM-SP-9271",
+          "OneTruck was dispatched with 2x Basket C/w Under Reamer from OD1(RCM-OD-993)to Weatherford Yard Mina Abdullah facility,as per delivery ticket RM-SP-9272",
+          "OneTruck was dispatched with 3xOD1 Empty food containers for Collection to Reliance Subhan facility, as per delivery ticket RM-SP-927",
+          "One Truck arrived with 3xH/H Basket C/w Stabilizers for OD1(CallOff:OD-SH1R-E-2-15)from Odfjell Mina Abdallahfacility, as per delivery ticket OWS-DT-DRT-091",
+          "OneTruck arrived with1xH/H Basket OWS Equipment for OD1(CallOff:OD-SH1R-E-4-088) from Odfjell Mina Abdallah facility,as per delivery ticket OWS-DT-DRT-091",
+          "One Boom Truck arrived with 30’’Tie Back MLS Runing Tool from KOC Shuaiba PipeYard, as per delivery ticket HPM-DT-165",
+          "OneTruck arrived with 1x4.5 mtr Basket OWS equipment for OD1(CallOff:OD-SH1R-C-3-14)from Odfjell Mina Abdallah facility,as per delivery ticket OWS-DT-FIS-033",
+          "Loaded 3 x Trucks with 30\" Casing and sent to Pipe Yard.",
+          "Loaded 1 x Truck with 2 x Baskets with backload of Under Reamer and sent to Weatherford.",
+          "Loaded 1 x Truck with Backload of 1 x Chemical Container and sent to Baroid.",
+          "Loaded 1 x Truck with 2 x Empty Food Containers and sent to Reliance.",
+          "Offloaded 3 x Trucks with TRS and Casing Spear from Odfjell",
+          "Offloaded 2 x Weatherford Baskets from CA1",
+          "Al Mansoori conducted inspection of 24\" Casing at Pipe Yard."
+        ],
+        "defects": [],
+        "_rows": [
+          50,
+          65
+        ],
+        "iso": "2026-11-16"
+      },
+      {
+        "day": "Tuesday",
+        "date": "17.11.2026",
+        "status": "Normal",
+        "lines": [
+          "One Truck was dispatched with 1x12.3mtr Basket Empty from to SinoGulf Mina Abdullahfacility, as per delivery ticket RM-SP-9275",
+          "One Truck was dispatched with 1x12.3mtr Positrack Tools from NOVA Ahmadi facility, as per delivery ticket RM-SP-9276",
+          "One Pickup was dispatched with 1x Carton Box with UPS hand Carry from OD1(RCM-OD-994) to Sperry SDL Mina Abdullah facility, as per delivery ticket RM-SP-9277",
+          "One Truck arrived with 2xH/H Basket Empty from Weatherford Yard Mina Abdullah facility, as per delivery ticket HPM-DT-1653",
+          "One Truck arrived with 1x10 Container with COSL Equipment as per call Off:OD-SH1R-E-1-3 from COSL Mina Abdallah facility, as per delivery ticket COSL-DT- OD-SH1R-E-2-3",
+          "One Truck arrived with 1x12.3mtr Positrack Tools from SinoGulf Mina Abdullah facility, as per delivery ticket HPM-DT-1654",
+          "Loaded 1 x Truck with Empty Basket and sent to Sino Gulf.",
+          "1 x Truck with 1 x Basket with Posi Traack Tools sent to NOV.",
+          "Offloaded 1 x Truck with 2 x Empty Baskets from Weatherford .",
+          "Offloaded 1 x Truck with 1 x Unit Rig Spares from COSL.",
+          "Al Mansoori conducted inspection of 24\" Casing at Pipe Yard."
+        ],
+        "defects": [],
+        "_rows": [
+          66,
+          76
+        ],
+        "iso": "2026-11-17"
+      },
+      {
+        "day": "Wednesday",
+        "date": "18.11.2026",
+        "status": "Normal",
+        "lines": [
+          "One Pickup was dispatched with COSL Backloads H-Carry from OD-1 (RCM-OD-995) to COSL Mina Abdullah Facility, as per Delivery Ticket RM-SP-9278.",
+          "One Boom Truck from Weatherford W/House was dispatched with X-over 8 5/8\" H90 LT Pin × 7 5/8\" Reg. Box & 7 5/8\" Reg. Pin × 8 5/8\" H90 LT Box to SIGS / Odfjell Workshop.",
+          "One Boom Truck from SIGS / Odfjell Workshop was dispatched with X-over to Weatherford W/House.",
+          "One Truck arrived with 30\" MLL-E Tieback Latch & Lock Tool from KOC Dispatch Ahmadi Facility, as per Delivery Ticket HPM-DT-1655.",
+          "One Truck arrived with 4 × 6 ft Mini-Container with Mud Chemical (Call Off: OD-SH1R-C-7-4 & OD-SH1R-C-10-4) from Baroid Magwa Plant Facility, as per Delivery Ticket BAR-DT-27",
+          "One Truck arrived with 7 mtr Basket, 30\" × 35\" Bow Centralizers, from Shuaiba KOC Pipe Yard, as per Delivery Ticket HPM-DT-1656.",
+          "One Boom Truck arrived with 2 × 26\" Kymera Bits & 1 × Bit Breaker from Baker Hughes EHO Ltd., Ahmadi Facility, as per Delivery Ticket HPM-DT-1657.",
+          "One Truck arrived with 1 × 6 ft Mini-Container with Mud Chemical (Call Off: OD-SH1R-E-2-4) from Baroid Magwa Plant Facility, as per Delivery Ticket BAR-DT-28.",
+          "Loaded Cargo for Rig OD1 on Charlie-3.",
+          "Offloaded 1 x Truck with Latch and Lock Tool from KOC",
+          "Offloaded 1 x Truck with 4 x Chemical Containers from Baroid",
+          "Offloaded 1 x Truck with 1 x Unit Centralizers & Swell Packers from KOC Pipe Yard",
+          "Offloaded 1 x Boom Truck with 2 x 26\" Kymera Drill Bits & Bit Breaker from Baker",
+          "Offloaded 1 x Truck with 1 x Chemical Container from Baroid",
+          "Al Mansoori conducted inspection of 24\" Casing at berth 20"
+        ],
+        "defects": [],
+        "_rows": [
+          77,
+          91
+        ],
+        "iso": "2026-11-18"
+      }
+    ]
+  },
+  "vessel": {
+    "from": "12.11.2026",
+    "to": "18.11.2026",
+    "days": [
+      {
+        "day": "Thursday",
+        "date": "12.11.2026",
+        "status": "Normal",
+        "lines": [
+          "Vessel CA1- Vessel remains standby anchorage near ORIENTAL DRAGON-1",
+          "Vessel CA3- Vessel at OD 1 location, heave up anchor@06:37,vessel in position on the p/s OD1@07:50,Deck cargo operation, Pax IN, Pull out@10:33, Exit to 500 m zone and departed to Shuaiba Port.@10:50, vessel arrived and secured at berth 20 @17:45, Pax OUT, Deck cargo operation, vessel remains alongside at Shuaiba Port, Berth 20",
+          "Vessel CA5- Vessel remains alongside at Shuaiba Port Berth 20,Cast off @09:08, departure to OD 1, vessel in post at stbd crane@13:25, deck cargo operation, shifted to port side , transferred fresh water (200M3), Pull out 500m@09:45,Exit 500m zone, vessel remain anchor at OD 1 location.",
+          "Vessel Charlie 3- Vessel STBY at berth 4"
+        ],
+        "defects": [],
+        "_rows": [
+          4,
+          7
+        ],
+        "iso": "2026-11-12"
+      },
+      {
+        "day": "Friday",
+        "date": "13.11.2026",
+        "status": "Normal",
+        "lines": [
+          "Vessel CA1- Vessel remains at OD1 location, Anchor heaved up@07:12,Vessel under Ports side Crane of@08:22,cargo operation, Vessel pulled out from OD1@09:36, exit to 500 M zone, Vessel remains standby anchorage near OD1 location.",
+          "Vessel CA3- Vessel remains alongside at Shuaiba Port Berth 20, Deck cargo operation, Vessel cast off from Shuaiba Port@11:10,arrived at OD1 Location@14:05, vessel in position on the p/s of OD1@14:55,Deck cargo operation,pullout@19:04, Exit to 500 M zone and standby anchored at OD1 Location.",
+          "Vessel CA5- Vessel remains at OD1 location, Anchor heaved up@09:05,departed to Shuaiba, vessel arrived and secured alongside at berth 20@12:40,deck cargo operation, vessel remain alongside at berth 20 , receiving fresh water is in progress(250M3)",
+          "Vessel Charlie 3- Vessel STBY at berth 4, received fresh water(19M3)"
+        ],
+        "defects": [],
+        "_rows": [
+          8,
+          11
+        ],
+        "iso": "2026-11-13"
+      },
+      {
+        "day": "Saturday",
+        "date": "14.11.2026",
+        "status": "Normal",
+        "lines": [
+          "Vessel CA1- Vessel remains at OD1 location, Anchor heaved up@07:26,Vessel under Ports side Crane of OD1@08:40,cargo operation, Vessel pulled out from OD1@11:12, exit to 500 M zone, Vessel remains standby anchorage near OD1 location, Anchor heaved up@23:10",
+          "Vessel CA3- Vessel at OD 1 location, heave up anchor@17:05, vessel in position on the p/s OD1@18:20, Deck cargo operation,pullout@20:45, exit to 500 m zone and departed to Shuaiba port@21:00, vessel arrived and standby 1 nm from Breakwater awaiting instructions from Shuaiba PC@23:40",
+          "Vessel CA5- Vessel remains alongside at Shuaiba Port Berth 20,fresh water received (36M3), received drill water(36M3)",
+          "Vessel Charlie 3- Vessel STBY at berth 4"
+        ],
+        "defects": [],
+        "_rows": [
+          12,
+          15
+        ],
+        "iso": "2026-11-14"
+      },
+      {
+        "day": "Sunday",
+        "date": "15.11.2026",
+        "status": "Normal",
+        "lines": [
+          "Vessel CA1- Vessel arrived outside 500 zone@00:00,Vessel under Ports side Crane of OD1@00:20,cargo operation, Vessel pulled out from OD1@09:00, exit to 500 M zone, Vessel remains standby anchorage near OD1 location, Anchor heaved up@18:04, Vessel under Ports side Crane of OD1@19:16, transferred drill water to OD1(100M3), cargo operation is in progress.",
+          "Vessel CA3- Vessel vessel arrived at Shuaiba Port Berth 20 @0:50, Deck cargo operation, Vessel remains alongside at Shuaiba Port, Berth 20.",
+          "Vessel CA5- Vessel remains alongside at Shuaiba Port Berth 20, deck cargo operation,cast off@09:25, arrived at OD 1 location and proceed to anchorage@12:35,vessel remain anchor at OD1 area.",
+          "Vessel Charlie 3- Vessel STBY at berth 4, castoff and proceed to Khiran@07:10, arrived Khiran@09:20, Pax IN, castoff and proceed to OD1@09:50,vessel alongside of OD1@ 13:22, Pax IN/OUT, pullout@13:50 and proceed to Khiran, arrived Khiran@16:40, proceed to Shuaiba port, arrived and secured alongside of berth 4@19:00 and STBY at berth 4"
+        ],
+        "defects": [],
+        "_rows": [
+          16,
+          19
+        ],
+        "iso": "2026-11-15"
+      },
+      {
+        "day": "Monday",
+        "date": "16.11.2026",
+        "status": "Normal",
+        "lines": [
+          "Vessel CA1- Vessel under Ports side Crane of OD1,cargo operation, Vessel pulled out from OD1@11:30, exit to 500 M zone and departed to Shuaiba, vessel arrived and secured Starboard side alongside at berth 20@14:42, cargo operation, Vessel cast off from Shuaiba@16:20, Vessel arrived at 500 meters of OD1@19:12,Vessel under Portside Crane of OD1@19:50, cargo operation, Vessel pulled out from OD1@22:55, exit to 500 M zone, Vessel remains standby anchorage near OD1 location.",
+          "Vessel CA3- Vessel remains alongside at Shuaiba Port Berth 20,Deck cargo operation.",
+          "Vessel CA5- Vessel remains at OD1 location, Anchor heaved up@01:10, In position at stbd side crane OD 1@02:00, deck cargo operation, Pull out@06:25, exit 500 M zone, STBY, Anchor heaved up@15:05, In position at port side of OD1@17:30,cargo operation, shifted to STBD side, transferred drill water to OD1(200 M3)",
+          "Vessel Charlie 3- Vessel STBY at berth 4,cargo operation, castoff and proceed to OD1 @17:25,vessel alongside of OD1@18:35, cargo operation, pullout@18:50 and proceed to Shuaiba port, arrived and secured alongside of berth 4@20:00 and STBY at berth 4"
+        ],
+        "defects": [],
+        "_rows": [
+          20,
+          23
+        ],
+        "iso": "2026-11-16"
+      },
+      {
+        "day": "Tuesday",
+        "date": "17.11.2026",
+        "status": "Normal",
+        "lines": [
+          "Vessel CA1- Vessel remains standby anchorage near OD1,Anchor heaved up@12:55,Vessel under STBD side Crane of OD1@14:10,Transferred Drill water(200M3),cargo operation, Vessel pulled out@18:50, exit to 500m zone , Vessel remains standby anchorage near OD1",
+          "Vessel CA3- Vessel remains alongside at Shuaiba Port Berth 20, Deck cargo operation.",
+          "Vessel CA5- Vessel remains at STBD side of OD1 , transferred fresh water (100M3), Pull out@02:07, exit to 500M, vessel remain anchor at OD 1 location.",
+          "Vessel Charlie 3- Vessel STBY at berth 4,cargo operation, Pax IN, castoff and proceed to OD1 @08:10,vessel alongside of OD1@09:25, cargo operation, Pax IN/OUT , pullout@10:15 and proceed to Shuaiba port, arrived and secured alongside of berth 4@11:25, Pax OUT and STBY at berth 4, Pax IN@17:20, castoff and proceed to OD1 @18:30,vessel alongside of OD1@19:40, Pax OUT , cargo operation, pullout@20:12 and proceed to Shuaiba port, arrived and secured alongside of berth 4@21:25 and and STBY at berth."
+        ],
+        "defects": [],
+        "_rows": [
+          24,
+          27
+        ],
+        "iso": "2026-11-17"
+      },
+      {
+        "day": "Wednesday",
+        "date": "18.11.2026",
+        "status": "Normal",
+        "lines": [
+          "Vessel CA1- Vessel remains standby anchorage near OD1",
+          "Vessel CA3- Vessel remains alongside at Shuaiba Port Berth 20, Rx 4 pcs batteries for GMDSS from Crest Argus 1 via Charlie 3.",
+          "Vessel CA5- Vessel remains at OD1 location, Anchor heaved up@16:40, In position at port side crane OD 1@19:20, deck cargo operation,DGPS loss signal@20:25, Pull out@20:27, exit 500 M zone, vessel remain STBY, anchor at OD 1 location",
+          "Vessel Charlie 3- Vessel STBY at berth 4,cargo operation, Pax IN, castoff and proceed to OD1 @10:50,Vessel called back to berth 4 , secured along side berth 4@11:25, Pax OUT,STBY, cargo operation, castoff and proceed to OD1 @ 13:00, vessel alongside of OD1@14:10, cargo operation, pullout@14:30 and proceed to Shuaiba port, arrived and secured alongside of berth 4@16:05, STBY at berth 4,cargo operation, castoff and proceed to OD1 @17:25,vessel alongside of OD1@18:35, cargo operation, pullout@18:45 and proceed to Shuaiba port, arrived and secured alongside of berth 4@20:00 and and STBY at berth."
+        ],
+        "defects": [],
+        "_rows": [
+          28,
+          31
+        ],
+        "iso": "2026-11-18"
+      }
+    ]
+  }
+}
