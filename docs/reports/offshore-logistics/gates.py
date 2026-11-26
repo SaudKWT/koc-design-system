@@ -110,7 +110,12 @@ with sync_playwright() as p:
     check(calls and guarded, f"replaceState called {len(calls)}x, all inside try")
     t1 = f.locator(L + ".k").first
     before = t1.locator(".k-value").inner_text()
-    t1.locator(".h").first.hover(); pg.wait_for_timeout(250)
+    # A point whose week differs from the figure on show. The first point did
+    # until report 35 matched the oldest week's 9 trips, and a scrub from 9 to
+    # 9 cannot be told from no scrub at all.
+    pt = t1.locator(".h").nth(t1.evaluate("""k => { const d = k.querySelector('.k-value').dataset.default;
+        return Math.max(0, [...k.querySelectorAll('.h')].findIndex(h => h.dataset.v !== d)); }"""))
+    pt.hover(); pg.wait_for_timeout(250)
     during = t1.locator(".k-value").inner_text()
     f.locator(L + ".panel-head h2").hover(); pg.wait_for_timeout(250)
     after = t1.locator(".k-value").inner_text()
@@ -141,8 +146,13 @@ with sync_playwright() as p:
         pg.touchscreen.tap(fb["x"] + c[0], fb["y"] + c[1]); pg.wait_for_timeout(300)
     t1 = f.locator(L + ".k").first
     rest = t1.locator(".k-value").inner_text()
-    t1.locator(".h").first.scroll_into_view_if_needed()
-    tap_center(t1.locator(".h").first)
+    # A point whose week differs from the figure on show. The first point did
+    # until report 35 matched the oldest week's 9 trips, and a scrub from 9 to
+    # 9 cannot be told from no scrub at all.
+    pt = t1.locator(".h").nth(t1.evaluate("""k => { const d = k.querySelector('.k-value').dataset.default;
+        return Math.max(0, [...k.querySelectorAll('.h')].findIndex(h => h.dataset.v !== d)); }"""))
+    pt.scroll_into_view_if_needed()
+    tap_center(pt)
     held = t1.locator(".k-value").inner_text()
     check(held != rest and t1.locator(".k-week").is_visible(),
           f"sparkline tap holds after the finger lifts ({rest} -> {held})")
