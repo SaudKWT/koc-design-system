@@ -1,0 +1,324 @@
+{
+  "reportDate": "2026-12-03",
+  "reportLabel": "03 Dec 2026",
+  "tabLabel": "26 Nov to 02 Dec",
+  "periodStart": "2026-11-26",
+  "periodEnd": "2026-12-02",
+  "periodLabel": "26 Nov to 02 Dec 2026",
+  "periodDays": 7,
+  "marsec": "Level 2",
+  "showArrows": true,
+  "provenance": "Email of 03.12.2026 from Rejeesh Kumar Kunjupillai plus DWOS_Weekly_Offshore_Logistics_Report_03.12.2026.xlsx (report 36, sheets Port, Vessel and Truck).",
+  "tripRule": "Trips are as reported in the covering email, which supersedes the workbook derivation.",
+  "movementRule": "One movement is one transfer between locations: port to rig, rig to port, or rig to rig. Repositioning at the rig already occupied does not count, nor does a shift between two port-side locations.",
+  "vesselTrips": {
+    "CA1": 4,
+    "CA3": 3,
+    "CA5": 1,
+    "Charlie-3": 2
+  },
+  "vesselMovements": {
+    "CA1": 7,
+    "CA3": 7,
+    "CA5": 3,
+    "Charlie-3": 6
+  },
+  "movementsAudit": {
+    "CA1": "7. Shuaiba to OD1 (26.11, Vessel E4); OD1 to Shuaiba (27.11, E8); Shuaiba to OD1 (28.11, E12); OD1 to Shuaiba and Shuaiba to OD1 (30.11, E20); OD1 to Shuaiba (01.12, E24); Shuaiba to OD1 (02.12, E28). Excludes the DGPS pull-outs and anchorage moves at OD1.",
+    "CA3": "7. OD1 to Shuaiba (26.11, E5); Shuaiba to OD1 (27.11, E9); OD1 to Shuaiba (28.11, E13); Shuaiba to OD1 (29.11, E17); OD1 to Shuaiba (30.11, E21, departed 23:12, at berth 20 at 02:15 on 01.12, E25); Shuaiba to OD1 (01.12, E25); OD1 to Shuaiba (02.12, E29). Excludes the side changes, the chopper-duty pull-out and the anchorage moves at OD1.",
+    "CA5": "3. OD1 to Shuaiba (27.11, E10); Shuaiba to OD1 (28.11, E14); OD1 to Shuaiba (02.12, E30). Excludes the DGPS stand-by and the anchorage moves and side changes at OD1.",
+    "Charlie-3": "6. Four on 26.11 (berth 4 to OD1, OD1 to Khiran, Khiran to OD1, OD1 to Shuaiba, E7); two on 28.11 (an OD1 round from berth 4, E15). At berth 4 on the other days."
+  },
+  "movementsByDay": [
+    {
+      "label": "Thu 26",
+      "n": 6
+    },
+    {
+      "label": "Fri 27",
+      "n": 3
+    },
+    {
+      "label": "Sat 28",
+      "n": 5
+    },
+    {
+      "label": "Sun 29",
+      "n": 1
+    },
+    {
+      "label": "Mon 30",
+      "n": 3
+    },
+    {
+      "label": "Tue 01",
+      "n": 2
+    },
+    {
+      "label": "Wed 02",
+      "n": 3
+    }
+  ],
+  "trucks": {
+    "rule": "From report 30, the daily IN and OUT counts are the workbook's own Truck sheet. Each day's audit lists the Port sheet rows behind it, and notes any row the Truck sheet reads differently.",
+    "byDay": [
+      {
+        "label": "Thu 26",
+        "date": "26.11.2026",
+        "out": 11,
+        "in": 9,
+        "audit": [
+          "Truck sheet: in 9, out 11",
+          "E13 out 1",
+          "E14 out 1 (to the pipe yard)",
+          "E15 out 1 boom truck",
+          "E16 out 1 (from the pipe yard)",
+          "E17 out 1",
+          "E18 out 1",
+          "E19 out 1",
+          "E26 out 2 (berth 20 to the pipe yard, RM-SP-9322 and 9323)",
+          "E27 out 2 (berth 20 to the pipe yard)",
+          "E20 in 1",
+          "E21 in 1 (from the pipe yard)",
+          "E22 in 1 (from the pipe yard)",
+          "E23 in 1",
+          "E24 in 1",
+          "E25 in 2",
+          "E28 in 2 (pipe yard to berth 20)",
+          "E4 summary of E13",
+          "E5 summary of E14",
+          "E6 summary of E15",
+          "E7 summary of E16 and E17",
+          "E8 summary of E18 and E19",
+          "E9 offload of E21 and E22",
+          "E10 offload of E23 and E24",
+          "E11 vessel op",
+          "E12 vessel op"
+        ]
+      },
+      {
+        "label": "Fri 27",
+        "date": "27.11.2026",
+        "out": 11,
+        "in": 6,
+        "audit": [
+          "Truck sheet: in 6, out 11",
+          "E29 out 2 (berth 20 to the pipe yard)",
+          "E30 out 9",
+          "E31 in 4 (pipe yard to berth 20)",
+          "E32 in 2",
+          "E33 summary of E29",
+          "E34 vessel op",
+          "E35 yard work",
+          "E36 vessel op",
+          "E37 offload of E29 at the pipe yard",
+          "E38 fluid (no quantity)",
+          "E39 yard work"
+        ]
+      },
+      {
+        "label": "Sat 28",
+        "date": "28.11.2026",
+        "out": 6,
+        "in": 8,
+        "audit": [
+          "Truck sheet: in 8, out 6",
+          "E40 out 1",
+          "E41 out 1 (to the pipe yard)",
+          "E42 out 1 (to the pipe yard)",
+          "E43 out 1 (to the pipe yard)",
+          "E46 out 2",
+          "E44 in 7",
+          "E45 in 1",
+          "E47 summary of E40",
+          "E48 summary of E42 and E43",
+          "E49 offload of E44",
+          "E50 offload of E45",
+          "E51 offload at the pipe yard",
+          "E52 vessel op",
+          "E53 vessel op",
+          "E54 fluid (no quantity)",
+          "E55 offload at the pipe yard, and 2 trucks to Hetco not counted by the sheet",
+          "E56 yard work",
+          "E57 vessel op"
+        ]
+      },
+      {
+        "label": "Sun 29",
+        "date": "29.11.2026",
+        "out": 4,
+        "in": 1,
+        "audit": [
+          "Truck sheet: in 1, out 4",
+          "E58 out 4 (pipe yard to KOC Yard 4)",
+          "E59 pickup, not counted by the sheet",
+          "E60 not counted by the sheet",
+          "E61 not counted by the sheet",
+          "E62 not counted by the sheet",
+          "E63 in 1",
+          "E64 to Hetco yard, not the port",
+          "E65 summary of E58",
+          "E66 summary of E60 and E61",
+          "E67 summary of E62",
+          "E68 offload of E63",
+          "E69 offload of E64",
+          "E70 vessel op",
+          "E71 fluid (no quantity)",
+          "E72 dry bulk",
+          "E73 yard work",
+          "E74 4 trucks to BG-1525, not counted by the sheet"
+        ]
+      },
+      {
+        "label": "Mon 30",
+        "date": "30.11.2026",
+        "out": 8,
+        "in": 6,
+        "audit": [
+          "Truck sheet: in 6, out 8",
+          "E75 out 1",
+          "E76 out 1 pickup",
+          "E77 out 1",
+          "E78 out 1",
+          "E79 out 1",
+          "E80 out 1",
+          "E81 out 1",
+          "E85 out 1 (food containers)",
+          "E82 in 4",
+          "E83 in 1 (at the pipe yard)",
+          "E84 in 1",
+          "E86 summary of E75 and E77 to E81 (says 5 trucks)",
+          "E87 loading to Cementing",
+          "E88 offload of E82",
+          "E89 offload of E83 and E84",
+          "E90 vessel op",
+          "E91 dry bulk",
+          "E92 dry bulk",
+          "E93 4 trucks to BG-1525, not counted by the sheet"
+        ]
+      },
+      {
+        "label": "Tue 01",
+        "date": "01.12.2026",
+        "out": 10,
+        "in": 13,
+        "audit": [
+          "Truck sheet: in 13, out 10",
+          "E94 out 1",
+          "E95 out 1",
+          "E96 out 6",
+          "E97 out 1 (to the pipe yard)",
+          "E98 out 1 (to the pipe yard)",
+          "E99 in 6",
+          "E100 in 4",
+          "E101 in 1",
+          "E102 in 2 (pipe yard to berth 20)",
+          "E103 summary of E96 (4 of its 6 trucks)",
+          "E104 summary of E94",
+          "E105 summary of E95",
+          "E106 summary of E96 (2 of its 6 trucks)",
+          "E107 summary of E97 and E98",
+          "E108 offload of E100",
+          "E109 offload of E101",
+          "E110 vessel op",
+          "E111 offload of E99 (2 of its 6 trucks)"
+        ]
+      },
+      {
+        "label": "Wed 02",
+        "date": "02.12.2026",
+        "out": 7,
+        "in": 5,
+        "audit": [
+          "Truck sheet: in 5, out 7",
+          "E112 out 1",
+          "E113 out 1 half lorry",
+          "E114 out 4",
+          "E115 in 5 (from the pipe yard)",
+          "E116 loading to COSL (the sheet's seventh OUT, or the E112 truck)",
+          "E117 summary of E113",
+          "E118 summary of E114",
+          "E119 offload of E115",
+          "E120 vessel op",
+          "E121 vessel op",
+          "E122 vessel op",
+          "E123 disposal at BG-1525"
+        ]
+      }
+    ]
+  },
+  "fluids": {
+    "bunkered": {
+      "Fresh water": 432,
+      "Fuel": 288,
+      "Drill water": 648
+    },
+    "delivered": {
+      "Fresh water": 200,
+      "Fuel": 0,
+      "Drill water": 800
+    },
+    "audit": {
+      "Fresh water bunkered": "Vessel E5 72 CA3 (26.11); E17 216 CA3 (29.11); E20 72 CA1 (30.11); E30 72 CA5 (02.12). Total 432, the sheet's own F3.",
+      "Drill water bunkered": "Vessel E17 144 CA3 (29.11); E24 252 CA1 (01.12); E30 252 CA5 (02.12). Total 648, the sheet's own H3.",
+      "Fuel bunkered": "Vessel E9 72.001 CA3 (27.11, text 'received', entered under transferred K9; Port E38 records the bunkering); E12 72.006 CA1 (28.11, Port E54); E17 144.014 CA3 (29.11, Port E71). Total 288.021, shown as 288. The sheet's J3 is 216.02.",
+      "Fresh water delivered": "Vessel E13 200 CA3 (28.11), to OD1. Total 200, the sheet's own G3.",
+      "Drill water delivered": "Vessel E9 150 CA3 (27.11); E10 150 CA5 (27.11); E24 250 CA1 (01.12); E28 250 CA1 (02.12), all to OD1. Total 800, the sheet's own I3.",
+      "Fuel delivered": "None. The sheet's K3 of 72.001 is CA3's bunkering on 27.11 (see above).",
+      "Dry bulk": "Bentonite: CA3 received 40 MT (29.11), CA1 20 MT (30.11) and transferred 30 MT to OD1 (29.11); CA5 received 10 MT of blended cement from OD1 (29.11). Tonnes, so not in the cubic-metre totals."
+    }
+  },
+  "slops": {
+    "receivedBbl": 0,
+    "dischargedBbl": 0,
+    "note": "CA5 received WBM slop from OD1 on 01.12 (Vessel E26) with no quantity; none discharged this week."
+  },
+  "activeRigs": 1,
+  "rigs": {
+    "OD1": {
+      "currentOperation": "Well No# SHU-0001R; drill 26\" x 28\" hole, current depth @ 1,915.0 ft",
+      "lastWeek": "M/U and RIH 26\" clean-out BHA; cleaned/reamed hole and POOH; M/U and RIH 26\" x 28\" MWD reamer BHA; reamed restriction; drilled/enlarged 26\" x 28\" hole from 1,080 ft with periodic wash-up/ream-down and MWD surveys",
+      "personnelOnboard": 102,
+      "visaHolders": 53,
+      "overstay": {
+        "KOC": 0,
+        "HLB": 2,
+        "COSL": 6
+      },
+      "nextSteps": "Drill 26\" x 28\" hole in Dammam FM to 1,903'; Rus FM to 2,552'; Redhuma FM to 4,260'; Tayarat FM to 5,392'"
+    }
+  },
+  "highlights": [],
+  "dataNotes": [
+    "<b>Trips as IN and OUT, and the totals differ.</b> CA1 3 IN / 4 OUT, CA3 4 IN / 3 OUT, CA5 2 IN / 1 OUT, Charlie-3 2 IN / 2 OUT. The OUT figure is used for each vessel: 10. The IN total is 11, as is the Vessel sheet's AD3 (AE3 is 10). It is the first week the two totals differ.",
+    "<b>OPH is not shown from this week.</b> It is off hired, and the email no longer reports it.",
+    "<b>CA3 fuel on 27.11: bunkered or delivered.</b> Vessel E9 says 'received Fuel(72.001 M3)' at berth 20, but the sheet enters it under fuel transferred (K9), and the Port sheet records a fuel bunkering to CA3 that day (E38). Read as bunkered: fuel bunkered 288 against the sheet's 216, delivered 0 against the sheet's 72. The fluids total is unchanged.",
+    "<b>Port fluid rows with no quantity.</b> E38 (27.11) and E54 (28.11) fuel bunkering, E71 (29.11) fuel and water bunkering, E72 and E92 dry bulk. Every quantity is from the Vessel sheet.",
+    "<b>Sunday 29.11: the Truck sheet and the Port rows disagree.</b> The sheet has 1 IN and 4 OUT. The Port rows send 12 trucks out (E58 four with rejected casing to KOC Yard 4, E59 to E62 four more, E74 four with full skips to BG-1525) and bring 1 in (E63; E64 went to the Hetco yard). The sheet's figures are used. If the Port rows are right, OUT is 8 higher.",
+    "<b>Other rows the Truck sheet does not count.</b> E55 (28.11) two trucks of rejected 24\" casing to the Hetco yard; E93 (30.11) four trucks with 16 full skips to BG-1525 (the sheet's 8 OUT that day match E75 to E81 and E85). If both are moves, OUT is 6 higher.",
+    "<b>Wednesday 02.12: 7 OUT or 6.</b> The sheet has 7 OUT; the Port dispatch rows add up to 6 (E112, E113, E114 with four trucks). E116 loads a truck with a faulty food container for COSL, which may be the E112 truck.",
+    "<b>Moves inside the port.</b> Trucks between berth 20 and the Shuaiba pipe yard: E26, E27 (26.11) and E29 (27.11) out, 6; E28 (26.11), E31 (27.11) and E102 (01.12) in, 8. The Truck sheet counts all 14. Without them the total is 91."
+  ],
+  "headline": "OD1 is drilling the 26\" x 28\" hole at 1,915 ft. Last week the hole was cleaned out and reamed, and the 26\" x 28\" hole was drilled and enlarged from 1,080 ft.",
+  "dailyOperations": {
+    "label": "Wed 02 Dec 2026",
+    "source": "Daily Ground Operations, as circulated in the 03.12.2026 email",
+    "lines": [
+      "One truck dispatched to Reliance Sobhan, Mina Abdullah, at the COSL yard, with an empty food container, per delivery ticket RM-SP-9369.",
+      "One half lorry dispatched to Wireline HPM, Mina Abdullah, with the radioactive source box (RCM-OD-1012), per delivery ticket RM-SP-9370.",
+      "Four trucks dispatched to BG-1525 for disposal with 15 full mud skips (RCM-OD-1013), per delivery tickets RM-SP-9371, 9372, 9373 and 9374.",
+      "Five trucks arrived from the Shuaiba pipe yard with 33 joints of 24\" 189 ppf casing for OD1.",
+      "One truck loaded with a faulty food container and sent to COSL for repair.",
+      "One half lorry loaded with the RA source, backloaded from OD1, and sent to HLB Wireline.",
+      "Four trucks loaded with 15 full mud skips and sent to BG-1525 for disposal.",
+      "Five trucks with 33 joints of 24\" 189 ppf casing from the pipe yard offloaded at berth 20.",
+      "Backload of 24\" casing offloaded from CA5.",
+      "Full mud skips offloaded from CA3.",
+      "43 joints of 24\" 189 ppf casing, L80, TSH ER, R3 (CAT ID 70126887), loaded on CA5.",
+      "15 skips of WBM cuttings disposed of at BG-1525."
+    ],
+    "extraNotes": [
+      "Vessel movements remain under <b>MARSEC Level 2</b>."
+    ]
+  }
+}
